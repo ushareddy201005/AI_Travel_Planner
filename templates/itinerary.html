@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Trip Itinerary</title>
+</head>
+
+<body>
+
+    <h1>{{ destination }} - Trip Itinerary</h1>
+
+    {% for day, places in itinerary.items() %}
+
+        <h2>Day {{ day }}</h2>
+
+        <ul>
+
+        {% for place in places %}
+
+            <li>
+                <strong>{{ place["Places to visit"] }}</strong><br>
+                Entry Fee: ₹{{ place["Entry Fee"] }}<br>
+                Best Time: {{ place["Best time"] }}
+            </li>
+
+            <br>
+
+        {% endfor %}
+
+        </ul>
+
+    {% endfor %}
+
+    <br>
+
+    <a href="/">⬅ Back to Home</a>
+
+</body>
+
+</html>
